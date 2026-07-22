@@ -1,0 +1,172 @@
+body {
+  background-color: #2F2626;
+  font-family: verdana;
+}
+
+.contenedor {
+  background-color: white;
+  max-width: 1100px;
+  margin: 10px auto;
+}
+
+.redes, .informacion, .nav, .navRight, .menus, .contenido, .cabecera {
+  display: flex;
+  flex-direction: row;
+}
+
+.cabecera {
+  background-color: #aa2d2f;
+}
+
+.cabRedes, .cabInformacion, .navLeft, .navRight {
+  width: 50%;
+}
+
+.cabRedes ul, .cabInformacion ul {
+  list-style: none;
+  padding: 0px;
+}
+.cabRedes ul li, .cabInformacion ul li {
+  padding: 0px 10px;
+}
+
+.informacion {
+  justify-content: right;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+.informacion a {
+  color: white;
+  text-decoration: none;
+}
+
+.navRight {
+  justify-content: right;
+  align-items: center;
+  color: #06193E;
+  font-weight: bold;
+  font-size: 16px;
+}
+.navRight ul {
+  list-style: none;
+  padding: 0px;
+}
+.navRight ul li {
+  padding: 0px 20px;
+}
+.navRight ul li a {
+  color: #06193E;
+  text-decoration: none;
+}
+.navRight ul li:last-child {
+  padding: 0px 10px;
+}
+
+.contenido {
+  justify-content: center;
+}
+
+.cuadro {
+  width: 30%;
+  background-color: #870B0D;
+  margin: 10px;
+}
+.cuadro h3 {
+  text-align: center;
+  color: #F2D20A;
+}
+.cuadro p {
+  color: white;
+  text-align: justify;
+  padding: 10px;
+}
+.cuadro img:hover + h3 + p {
+  /*transition: all 2.5s;*/
+  animation: reaparecer 6s forwards;
+}
+
+@keyframes reaparecer {
+  0% {
+    opacity: 1;
+  }
+  10% {
+    opacity: 0;
+  }
+  90% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.redes li img:hover {
+  scale: 1.9;
+  transition: all 1.5s;
+}
+.redes li img:not(hover) {
+  scale: 1;
+  transition: all 6.5s;
+}/*# sourceMappingURL=estilo.css.map */
+.pie{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.pieLeft{
+  width:60%;
+  padding-bottom: 15px;
+  border: 1px solid red;
+  background-color: #aa2d2f;
+  padding: 10px;
+}
+.pieRight{
+  width: 30%;
+  padding: 10px;
+}
+.controles{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  align-items: center;
+}
+.controls{
+  height: 30px;
+  width: 90%;
+  border-radius: 5px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid rgb(210, 208, 208);
+}
+.controles2{
+  display: flex;
+  flex-direction: column;
+}
+.controles3{
+  display: flex;
+  justify-content: center;
+}
+.controls2{
+  width: 50%;
+  margin-top: 15px;
+  height: 40px;
+  background-color: #F2D20A;
+  border-radius: 10px;
+  border: 1px solid #F2D20A;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
+p{
+			line-height:1.8em;
+			padding:7px;
+		}
+    .blanco{
+			color:white;
+      text-align: justify;
+		}
